@@ -1,6 +1,7 @@
 {
   "name": "mathebingo",
   "private": true,
+  "license": "PolyForm-Noncommercial-1.0.0",
   "type": "module",
   "scripts": {
     "start": "node server/index.mjs",

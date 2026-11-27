@@ -125,12 +125,13 @@ Sie erzeugt die Rechnungen mit demselben Algorithmus, auf Wunsch per Timer, und 
 
 ## Lizenz
 
-© 2026 Daniel von Laufenberg – **Mathebingo** steht unter der Lizenz
-[Creative Commons Namensnennung – Nicht kommerziell – Weitergabe unter gleichen Bedingungen 4.0 International (CC BY-NC-SA 4.0)](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.de).
-Der vollständige Lizenztext steht in [`LICENSE`](LICENSE).
+© 2026 Daniel von Laufenberg. Der Programmcode von **Mathebingo** steht unter der
+[PolyForm Noncommercial License 1.0.0](LICENSE).
 
-- ✅ **Erlaubt:** Schulen, Lehrkräfte, Hochschulen und andere Bildungseinrichtungen dürfen das Spiel frei nutzen, kopieren, weitergeben und anpassen, auch im Unterricht und auf eigenen Servern.
-- 📝 **Bedingungen:** Den Urheber und die Lizenz nennen. Veränderte Versionen müssen unter derselben Lizenz weitergegeben werden.
-- 🚫 **Nicht erlaubt:** jede kommerzielle Nutzung, zum Beispiel Verkauf, Einbau in kostenpflichtige Produkte oder Plattformen oder Nutzung durch gewinnorientierte Anbieter. Wer das möchte, braucht eine gesonderte Erlaubnis des Urhebers.
+- ✅ **Erlaubt:** Nutzen, Kopieren, Verändern und Weitergeben für jeden nichtkommerziellen Zweck. Das schließt Schulen, Hochschulen und andere Bildungs- und gemeinnützige Einrichtungen ausdrücklich ein, auch auf eigenen Servern.
+- 📝 **Bedingung:** Der Hinweis „Required Notice“ aus [`LICENSE`](LICENSE) muss bei der Weitergabe erhalten bleiben.
+- 🚫 **Nicht erlaubt ohne Zustimmung:** jede kommerzielle Nutzung, zum Beispiel Verkauf oder Einbau in kostenpflichtige Produkte. Anfragen bitte als [Issue](../../issues).
+
+Versionen bis einschließlich 27.11.2026 wurden unter CC BY-NC-SA 4.0 veröffentlicht. Für diese Stände gilt die alte Lizenz weiter.
 
 Eingebundene Bibliotheken von Drittanbietern behalten ihre eigenen Lizenzen: [qrcode-generator](https://github.com/kazuhikoarase/qrcode-generator) (MIT) sowie die Schriften Lato und Josefin Sans (SIL OFL 1.1) liegen in `vendor/`. [PeerJS](https://github.com/peers/peerjs) (MIT) lädt nur die GitHub-Pages-Variante von unpkg.com nach. Für den Server gilt: [ws](https://github.com/websockets/ws) (MIT), [@auth/core](https://github.com/nextauthjs/next-auth) (ISC).
